@@ -1,0 +1,67 @@
+# ═══════════════════════════════════════════════════════
+#  VisionCore — .gitignore
+#  Keeps credentials, logs, models & build artifacts OUT
+# ═══════════════════════════════════════════════════════
+
+# ── Sensitive / Secret Files ──────────────────────────
+config.py
+settings.json
+vapid_keys.json
+subscriptions.json
+temp_vapid_private.pem
+
+# ── Logs with Personal Data ───────────────────────────
+PyWhatKit_DB.txt
+cloudflare.log
+
+# ── ML Model Weights (too large for GitHub) ───────────
+*.pt
+*.pth
+*.task
+
+# ── Generated Reports & Runtime Data ─────────────────
+reports/*.pdf
+reports/energy_audit.csv
+
+# ── Test Assets ───────────────────────────────────────
+OIP.jpeg
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# ── Flutter / Mobile App Build ────────────────────────
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.flutter-plugins-dependencies
+mobile_app/.idea/
+mobile_app/*.iml
+mobile_app/android/local.properties
+mobile_app/android/.gradle/
+mobile_app/android/.kotlin/
+mobile_app/android/app/debug/
+mobile_app/android/app/profile/
+mobile_app/android/app/release/
+mobile_app/pubspec.lock
+
+# ── IDE / Editor ──────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# ── OS ────────────────────────────────────────────────
+*.swp
+*.swo
+*~

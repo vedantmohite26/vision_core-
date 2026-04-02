@@ -1,0 +1,4 @@
+{
+  "public_key": "YOUR_VAPID_PUBLIC_KEY_HERE",
+  "private_key_pem": "-----BEGIN PRIVATE KEY-----\nYOUR_PRIVATE_KEY_HERE\n-----END PRIVATE KEY-----\n"
+}

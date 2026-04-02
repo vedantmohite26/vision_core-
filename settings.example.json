@@ -1,0 +1,6 @@
+{
+  "receiver_email": "admin@example.com",
+  "room_name": "Lab 1",
+  "alert_delay": 15,
+  "whatsapp_receiver": "+1234567890"
+}

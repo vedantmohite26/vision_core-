@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Authentication | VisionCore{% endblock %}
+
+{% block content %}
+<div style="display: flex; align-items: center; justify-content: center; min-height: 70vh;">
+    <div class="bento-card" style="width: 100%; max-width: 400px; padding: 3rem 2rem; border-radius: 2rem;">
+        <div style="text-align: center; margin-bottom: 2.5rem;">
+            <div class="brand-icon" style="margin: 0 auto 1.5rem; width: 64px; height: 64px; font-size: 2rem;">V</div>
+            <h1 style="font-size: 1.75rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.5rem;">Secure Access</h1>
+            <p style="color: var(--text-dim); font-size: 0.9rem;">Enter your 6-digit access PIN</p>
+        </div>
+
+        <form method="POST" id="login-form">
+            <div style="display: flex; justify-content: space-between; gap: 8px; margin-bottom: 2rem;">
+                <input type="password" name="pin" maxlength="6" inputmode="numeric" autocomplete="one-time-code" autofocus
+                    style="width: 100%; text-align: center; font-size: 2.5rem; letter-spacing: 0.5rem; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 1rem; color: #fff; padding: 1.5rem 0;"
+                    placeholder="••••••" required>
+            </div>
+
+            {% if error %}
+            <div style="background: rgba(239, 68, 68, 0.1); border: 1px solid var(--danger); color: var(--danger); padding: 1rem; border-radius: 12px; font-size: 0.85rem; font-weight: 700; text-align: center; margin-bottom: 1.5rem;">
+                ⚠️ {{ error }}
+            </div>
+            {% endif %}
+
+            <button type="submit" class="btn-cta" style="width: 100%; justify-content: center;">
+                Authenticate Session
+            </button>
+        </form>
+
+        <div style="margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.5rem; text-align: center;">
+            <p style="font-size: 0.75rem; color: var(--text-dim); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">
+                Node: SECTOR-7G • Encrypted
+            </p>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Hide the sidebar for the login page */
+    .sidebar { display: none !important; }
+    .main-viewport { max-width: 100% !important; margin: 0 auto; }
+</style>
+{% endblock %}
